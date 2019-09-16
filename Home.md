@@ -273,58 +273,19 @@ Standard, Enterprise 32/64 бит.
 
 ﻿
 
-.. container:: header
 
-   .. rubric:: Совместимость с другими продуктами
-      :class: p_Heading1
+Совместимость с другими продуктами
+
 
 Система CTI Outbound версии 6.0 совместима со следующими продуктами:
 
-.. container::
+1.CTI Outbound
 
-   .. raw:: html
+2.Cisco ® Agent Desktop
 
-      <table class="cti_table" style="width:100%; background-color:#f2f2f2; border:solid 4px #ffffff; border-spacing:0px; border-collapse:collapse;">
+3.Cisco ® IVR
 
-   .. raw:: html
-
-      <tr style="text-align:left;vertical-align:middle;">
-
-   .. raw:: html
-
-      <td rowspan="2" style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
-
-   CTI Outbound
-
-.. raw:: html
-
-   </td>
-
-.. raw:: html
-
-   <td rowspan="2" style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
-
-Cisco ® Agent Desktop
-
-.. raw:: html
-
-   </td>
-
-.. raw:: html
-
-   <td rowspan="2" style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
-
-Cisco ® IVR
-
-.. raw:: html
-
-   </td>
-
-.. raw:: html
-
-   <td colspan="3" style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
-
-Cisco ® CVP
+4.Cisco ® CVP
 
 .. raw:: html
 
