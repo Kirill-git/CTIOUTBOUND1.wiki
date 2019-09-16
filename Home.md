@@ -279,8 +279,8 @@ Standard, Enterprise 32/64 бит.
 
 Система CTI Outbound версии 6.0 совместима со следующими продуктами:
 
-                 +-------------------------------------------------------------------------------------------+
-                 |CTI Outbound|Cisco®Agent Desktop|Cisco®IVR|Cisco®CVP|Cisco®UCC Enterprise|Cisco®UCC Express| 
+        +-------------------------------------------------------------------------------------------+
+        |CTI Outbound|Cisco®Agent Desktop|Cisco®IVR|Cisco®CVP|Cisco®UCC Enterprise|Cisco®UCC Express| 
 
 
 
