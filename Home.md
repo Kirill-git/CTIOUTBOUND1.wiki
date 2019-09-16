@@ -213,24 +213,24 @@ Predictive необходимо учитывать звонки, отброше�
 
  
 
-Требования к программному обеспечению
+Требования к программному обеспечению:
 
-•ОС Microsoft XP, Windows 2003, 2003 R2, 2008, 2008 R2, 2012 R2.
+1.ОС Microsoft XP, Windows 2003, 2003 R2, 2008, 2008 R2, 2012 R2.
 Редакции: Standard, Enterprise 32/64 бит;
 
-•Cisco ® UCC Enterprise 7.х-11.6;
+2.Cisco ® UCC Enterprise 7.х-11.6;
 
-•Cisco ® UCC Express 7.x-11.6;
+3.Cisco ® UCC Express 7.x-11.6;
 
-•Cisco ® IVR 7.х-8.5;
+4.Cisco ® IVR 7.х-8.5;
 
-•Cisco ® Customer Voice Portal 7.0; 11.6;
+5.Cisco ® Customer Voice Portal 7.0; 11.6;
 
-•Cisco ® UCM 6.x-12.0;
+6.Cisco ® UCM 6.x-12.0;
 
-•Cisco ® Border Element 15.1M&T, 15.2M&T,15.3M&T;
+7.Cisco ® Border Element 15.1M&T, 15.2M&T,15.3M&T;
 
-•Cisco ® Unified Sip Proxy 8.5, 8.6.
+8.Cisco ® Unified Sip Proxy 8.5, 8.6.
 
  
 
