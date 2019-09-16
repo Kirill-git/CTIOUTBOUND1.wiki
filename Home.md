@@ -287,57 +287,13 @@ Standard, Enterprise 32/64 бит.
 
 4.Cisco ® CVP
 
-.. raw:: html
-
-   </td>
-
-.. raw:: html
-
-   <td colspan="2" style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
-
 Cisco ® UCC Enterprise
 
-.. raw:: html
-
-   </td>
-
-.. raw:: html
-
-   <td style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
-
-Cisco ® UCC
-
-Express
-
-.. raw:: html
-
-   </td>
-
-.. raw:: html
-
-   <td style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
+Cisco ® UCC Express
 
 Cisco ® UCM
 
- 
-
-.. raw:: html
-
-   </td>
-
-.. raw:: html
-
-   <td style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
-
 Cisco ® Unified Border Element IOS
-
-.. raw:: html
-
-   </td>
-
-.. raw:: html
-
-   <td style="vertical-align:middle; background-color:#d3302b; padding:2px; border:solid 2px #ffffff;">
 
 Cisco ® Unified SIP Proxy
 
