@@ -234,42 +234,42 @@ Predictive необходимо учитывать звонки, отброше�
 
  
 
-Требования к базе данных
+Требования к базе данных:
 
-•Microsoft SQL Server 2008, 2008 R2, 2012, 2016. Редакции: Express,
+1.Microsoft SQL Server 2008, 2008 R2, 2012, 2016. Редакции: Express,
 Standard, Enterprise 32/64 бит.
 
-•Значение Collation SQL Server должно быть Cyrillic_General_CI_AS.
+2.Значение Collation SQL Server должно быть Cyrillic_General_CI_AS.
 
  
 
-Дополнительное программное обеспечение
+Дополнительное программное обеспечение:
 
-•CTI Unified Configurator (устанавливается автоматически при наличии
+1.CTI Unified Configurator (устанавливается автоматически при наличии
 дистрибутива инсталлятором CTI Outbound);
 
-•Windows Installer 4.7 (требуется ручная установка);
+2.Windows Installer 4.7 (требуется ручная установка);
 
-•.NET Framework 4.0 (требуется ручная установка);
+3..NET Framework 4.0 (требуется ручная установка);
 
-•.NET Framework 4.5+ (требуется ручная установка);
+4..NET Framework 4.5+ (требуется ручная установка);
 
-•Microsoft Visual C++ 2008 Redistributable 9.0 (требуется ручная
+5.Microsoft Visual C++ 2008 Redistributable 9.0 (требуется ручная
 установка);
 
-•Microsoft Visual C++ 2010 x86 Redistributable 10.0 (требуется ручная
+6.Microsoft Visual C++ 2010 x86 Redistributable 10.0 (требуется ручная
 установка);
 
-•Microsoft Visual C++ 2010 x64 Redistributable 10.0 (требуется ручная
+7.Microsoft Visual C++ 2010 x64 Redistributable 10.0 (требуется ручная
 установка).
 
-•Microsoft Visual C++ 2013 x86 Redistributable 10.0 (требуется ручная
+8.Microsoft Visual C++ 2013 x86 Redistributable 10.0 (требуется ручная
 установка);
 
-•Microsoft Visual C++ 2013 x64 Redistributable 10.0 (требуется ручная
+9.Microsoft Visual C++ 2013 x64 Redistributable 10.0 (требуется ручная
 установка).
 
-•Необходимо установить Desktop Experience (через Server Manager).
+10.Необходимо установить Desktop Experience (через Server Manager).
 
 ﻿
 
