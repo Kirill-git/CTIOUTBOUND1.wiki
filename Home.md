@@ -282,7 +282,7 @@ Standard, Enterprise 32/64 бит.
       +-----------------------------------------------------------------------------------------------+
       |CTI Outbound|Cisco®Agent Desktop|Cisco®IVR|  Cisco®CVP |Cisco®UCC Enterprise |Cisco®UCC Express| 
       |            |                   |         |7.x|8.x|10.5|7.x-11.6|Parent/Child|7.x-11.6         |
-      |
+      |            |                   |         |   |   |    |        |            |                 |
 
    
 7.х
