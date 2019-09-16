@@ -148,7 +148,7 @@ OutboundCallHandler-x64--6.0.exe).
 CPU x86 1,4GHz или выше;
 
 RAM 1Gb или выше. При установке на сервер с установленным MS SQL Server
--1,5Gb или выше.
+        -1,5Gb или выше.
 
  
 
