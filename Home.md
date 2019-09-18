@@ -430,7 +430,12 @@ Standard, Enterprise 32/64 бит.
                                                           при получении списка контактов к обзвону         
                                                           (sOBDContactLst)
       |----------------------------------------------|------------------------------------------------|
-   OUTBOUND-346  "Cannot insert the value NULL into column 'SubKey1Id', table 'Outbound5.dbo. tContact'; column does not allow nulls. UPDATE fails." при обновлении БД Outbound до версии 6.0.0.332 с 6.0.0.272
+                       OUTBOUND-346                       "Cannot insert the value NULL into column            
+                                                          'SubKey1Id', table 'Outbound5.dbo.tContact';|               
+                                                          column does not allow nulls. UPDATE fails." |                  
+                                                          при обновлении БД Outbound до версии        |            
+                                                          6.0.0.332 с 6.0.0.272                       |
+      |----------------------------------------------|------------------------------------------------|
    OUTBOUND-342  В случае получения 491 Request Pending происходит множественная пересылка оригинального SIP запроса вместо единичной отправки (может проявляться как односторонняя слышимость)
    OUTBOUND-341  Происходит завершения диалога после выполнения трансфера (не REFER), т.к. в режиме проксирования SIP-сообщений ACK пересылается с неверным CSeq
    OUTBOUND-338  После выполнения трансфера при окончании диалога осуществляется повторная пересылка SIP запроса BYE после получения ответа
