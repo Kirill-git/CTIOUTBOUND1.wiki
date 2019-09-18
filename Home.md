@@ -404,9 +404,15 @@ Standard, Enterprise 32/64 бит.
                                                           исходящий вызов на этот же номер телефона в                
                                                           режиме Predictive с парковкой на IVR и                  
                                                           произошла ошибка на этапе трансфера
-
-   OUTBOUND-364  В журнал звонков не записывается идентификатор агента при успешном дозвоне
-   OUTBOUND-360  `"Cannot insert the value NULL into column 'SubKey1Id', table 'Outbound6_323.dbo.tContact'" при попытке импорта контакта через Management API. <#osobennostiobnovlenja60.html>`__
+      |----------------------------------------------|------------------------------------------------|
+                       OUTBOUND-364                       В журнал звонков не записывается                    
+                                                          идентификатор агента при успешном дозвоне   
+      |----------------------------------------------|------------------------------------------------|
+                       OUTBOUND-360                       Cannot insert the value NULL into column            
+                                                         'SubKey1Id',table'Outbound6_323.dbo.tContact'|                 
+                                                          при попытке импорта контакта черезManagement|                 
+                                                          API. <#osobennostiobnovlenja60.html>`__     |
+      |----------------------------------------------|------------------------------------------------|
    OUTBOUND-359  Could not find stored procedure 'sSettingGet' при чистом разворачивании БД Outbound
    OUTBOUND-357  Не происходит подстановка имени контакта в шаблон сообщения в кампаниях с режимами обзвона Email и SMS
    OUTBOUND-354  Падение службы CTI Outbound Dialer из-за ошибки "System.NullReferenceException: Object reference not set to an instance of an object"
