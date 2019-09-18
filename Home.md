@@ -413,10 +413,23 @@ Standard, Enterprise 32/64 бит.
                                                           при попытке импорта контакта черезManagement|                 
                                                           API. <#osobennostiobnovlenja60.html>`__     |
       |----------------------------------------------|------------------------------------------------|
-   OUTBOUND-359  Could not find stored procedure 'sSettingGet' при чистом разворачивании БД Outbound
-   OUTBOUND-357  Не происходит подстановка имени контакта в шаблон сообщения в кампаниях с режимами обзвона Email и SMS
-   OUTBOUND-354  Падение службы CTI Outbound Dialer из-за ошибки "System.NullReferenceException: Object reference not set to an instance of an object"
-   OUTBOUND-353  Остановка обзвона из-за ошибки "Cannot insert duplicate key in object 'dbo.#contactIds'" при получении списка контактов к обзвону (sOBDContactLst)
+                       OUTBOUND-359                       Could not find stored procedure'sSettingGet'|                  
+                                                          при чистом разворачивании БД Outbound
+      |----------------------------------------------|------------------------------------------------|
+                       OUTBOUND-357                       Не происходит подстановка имени контакта в                 
+                                                          шаблон сообщения в кампаниях с режимами                   
+                                                          обзвона Email и SMS
+      |----------------------------------------------|------------------------------------------------|
+                       OUTBOUND-354                       Падение службы CTI Outbound Dialer из-за                   
+                                                          ошибки "System.NullReferenceException:                     
+                                                          Object reference not set to an instance of                     
+                                                          an object"
+      |----------------------------------------------|------------------------------------------------|
+                       OUTBOUND-353                       Остановка обзвона из-за ошибки"Cannot insert|            
+                                                          duplicate key in object 'dbo.#contactIds'"                    
+                                                          при получении списка контактов к обзвону         
+                                                          (sOBDContactLst)
+      |----------------------------------------------|------------------------------------------------|
    OUTBOUND-346  "Cannot insert the value NULL into column 'SubKey1Id', table 'Outbound5.dbo. tContact'; column does not allow nulls. UPDATE fails." при обновлении БД Outbound до версии 6.0.0.332 с 6.0.0.272
    OUTBOUND-342  В случае получения 491 Request Pending происходит множественная пересылка оригинального SIP запроса вместо единичной отправки (может проявляться как односторонняя слышимость)
    OUTBOUND-341  Происходит завершения диалога после выполнения трансфера (не REFER), т.к. в режиме проксирования SIP-сообщений ACK пересылается с неверным CSeq
