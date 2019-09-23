@@ -583,19 +583,35 @@ SkGId таблицы tSubKey перенесутся данные из столб
 
 Известные ошибки и ограничения
       
-Идентификатор ОПИСАНИЕ  ОШИБКИ (ограничения)
-   OUTBOUND-367  `"The Service Broker in database %DatabaseName% cannot be enabled because there is already an enabled Service Broker with the same ID." при обновлении БД Outbound и\или OutboundStatistics <#osobennostiobnovlenja60.html>`__
-   OUTBOUND-368  `"Cannot create a new Service Broker in  a mirrored database" при обновлении БД Outbound и\или OutboundStatistics с настроенным зеркалированием или в конфигурации Always-On <#osobennostiobnovlenja60.html>`__
-   OUTBOUND-183  Нельзя установить\обновить базы данных Outbound и OutboundStatistics с использованием Windows-аутентификации на SQL Server/
-   ============= ==============================================================================================================================================================================================================================
-
+   +-----------------------------------+-----------------------------------+          
+   |          Идентификатор            |    ОПИСАНИЕ  ОШИБКИ (ограничения) |
+   |=======================================================================|           
+   |           OUTBOUND-367            |  `"The Service Broker in database |                                 
+   |                                   |  %DatabaseName% cannot be enabled |                                        
+   |                                   |  because there is already an      |                                        
+   |                                   |  enabled Service Broker with the  |                                           
+   |                                   |  same ID." при обновлении БД      |                                       
+   |                                   |  Outbound и\или OutboundStatistics|              
+   |                                   |  <#osobennostiobnovlenja60.html>`_|
+   |-----------------------------------|-----------------------------------|
+   |           OUTBOUND-368            |  `"Cannot create a new Service    |                                         
+   |                                   |  Broker in  a mirrored database"  |                                            
+   |                                   |  при обновлении БД Outbound и\или |                             
+   |                                   |  OutboundStatistics с настроенным |                                
+   |                                   |  зеркалированием или в            |                                   
+   |                                   |  конфигурации Always-On           |                          
+   |                                   |  <#osobennostiobnovlenja60.html>`_|
+   |-----------------------------------|-----------------------------------|
+   |           OUTBOUND-183            |  Нельзя установить\обновить базы  |                                          
+   |                                   |  данных Outbound и                |                              
+   |                                   |  OutboundStatistics с             |                                  
+   |                                   |  использованием                   |                                        
+   |                                   |  Windows-аутентификации на SQL    |                                         
+   |                                   |  Server/                          | 
+   +-----------------------------------+-----------------------------------+
 ﻿
-
-.. container:: header
-
-   .. rubric:: Особенности обновления
-      :class: p_Heading1
-
+Особенности обновления
+      
 ЗНАЧЕНИЕ ПАРАМЕТРА COLLATION
 
 В БД Outbound в таблице tContactLog колонка ccContactLogId с вычисляемым
@@ -655,8 +671,6 @@ CTI Outbound хранит настройки в реестре в ветке "CT
 
 15.SkGid3.
 
- 
-
 Особенности обновления БД Outbound и\или OutboundStatistics с
 настроенным зеркалированием или в конфигурации Always-On
 
@@ -672,9 +686,7 @@ CTI Outbound хранит настройки в реестре в ветке "CT
 
 3.восстановить зеркалирование.
 
- 
-
-Если обновление прерывается с ошибкой "The Service Broker in database
+ Если обновление прерывается с ошибкой "The Service Broker in database
 Outbound (или OutboundStatistics)  cannot be enabled because there is
 already an enabled Service Broker with the same ID." , то требуется
 выполнить скрипт:
@@ -689,6 +701,5 @@ GO
 
  
 
-.. |warning| image:: OPF/warning.gif
-.. |information| image:: OPF/information.gif
+
 
